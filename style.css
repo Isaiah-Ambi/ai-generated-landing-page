@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+
+:root {
+  --background: #F7F5F0;
+  --primary: #1C1C1E;
+  --Accent: #2E7D60;
+  --borders: #E8E4DC;
+
+  --font-heading: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+body {
+  background-color: var(--background);
+  /* border-color: var(--borders); */
+    color: var(--primary);
+    font-family: var(--font-body);
+    margin: 0;
+
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    border-color: var(--borders);
+}
+
+.hero-section .headline {
+    font-family: var(--font-heading);
+    color: var(--primary);
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.hero-section .subtext {
+    font-size: 1.2em;
+    color: var(--primary);
+    margin-bottom: 30px;
+}
+
+.hero-section button {
+    background-color: var(--Accent);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 0 10px;
+}
+
+h1 {
+    font-family: var(--font-heading);
+    color: var(--primary);
+}
+
+.btn-get-started {
+    background-color: var(--Accent);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.social-proof {
+    /* display: flex; */
+    /* justify-content: center; */
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.logos {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+}
+
+.logos img {
+    max-width: 100px;
+    height: auto;
+}
+
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 40px 20px;
+}
+
+.feature {
+    background-color: white;
+    border: 1px solid var(--borders);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.feature h3 {
+    font-family: var(--font-heading);
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.cta {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.cta button {
+    background-color: var(--Accent);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--borders);
+}
+
+footer p {
+    margin: 0;
+    color: var(--primary);
+}
+
+.footer-links {
+    margin-top: 10px;
+
+}
+.footer-links a {
+    color: var(--primary);
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 0 10px;
+    }
+
+    .hero-section .headline {
+        font-size: 1.5em;
+    }
+
+    .hero-section .subtext {
+        font-size: 1em;
+    }
+
+    .social-proof .logos {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .cta {
+        flex-direction: column;
+    
+        gap: 10px;
+    }
+
+    .cta button {
+        width: 100%;
+    }
+
+    .footer-links {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}

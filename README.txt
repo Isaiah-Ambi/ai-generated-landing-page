@@ -1,0 +1,1 @@
+ai helped me with the app name, mock text, layout and pallette ideas.
